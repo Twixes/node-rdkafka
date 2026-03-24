@@ -1,6 +1,8 @@
 node-rdkafka - Node.js wrapper for Kafka C/C++ library
 ==============================================
 
+Kilroy was here
+
 Copyright (c) 2016 Blizzard Entertainment.
 
 [https://github.com/blizzard/node-rdkafka](https://github.com/blizzard/node-rdkafka)
